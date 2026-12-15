@@ -1,0 +1,155 @@
+<?xml version="1.0"?>
+<sdf version="1.9">
+  <model name="aruco_pad_7">
+    <static>true</static>
+    <pose>0.35 0 0 0 0 0</pose>
+    <link name="board">
+      
+    <visual name="white_board">
+      <pose>0 0 0.006 0 0 0</pose>
+      <geometry><box><size>1.2 1.2 0.002</size></box></geometry>
+      <material><ambient>1 1 1 1</ambient><diffuse>1 1 1 1</diffuse></material>
+    </visual>
+    <visual name="black_0_0">
+      <pose>-0.375 0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_0_1">
+      <pose>-0.22499999999999998 0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_0_2">
+      <pose>-0.075 0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_0_3">
+      <pose>0.075 0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_0_4">
+      <pose>0.22499999999999998 0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_0_5">
+      <pose>0.375 0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_1_0">
+      <pose>-0.375 0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_1_3">
+      <pose>0.075 0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_1_4">
+      <pose>0.22499999999999998 0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_1_5">
+      <pose>0.375 0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_2_0">
+      <pose>-0.375 0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_2_1">
+      <pose>-0.22499999999999998 0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_2_3">
+      <pose>0.075 0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_2_4">
+      <pose>0.22499999999999998 0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_2_5">
+      <pose>0.375 0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_3_0">
+      <pose>-0.375 -0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_3_5">
+      <pose>0.375 -0.075 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_4_0">
+      <pose>-0.375 -0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_4_1">
+      <pose>-0.22499999999999998 -0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_4_2">
+      <pose>-0.075 -0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_4_4">
+      <pose>0.22499999999999998 -0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_4_5">
+      <pose>0.375 -0.22499999999999998 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_5_0">
+      <pose>-0.375 -0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_5_1">
+      <pose>-0.22499999999999998 -0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_5_2">
+      <pose>-0.075 -0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_5_3">
+      <pose>0.075 -0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_5_4">
+      <pose>0.22499999999999998 -0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    <visual name="black_5_5">
+      <pose>0.375 -0.375 0.009 0 0 0</pose>
+      <geometry><box><size>0.15 0.15 0.002</size></box></geometry>
+      <material><ambient>0 0 0 1</ambient><diffuse>0 0 0 1</diffuse></material>
+    </visual>
+    </link>
+  </model>
+</sdf>

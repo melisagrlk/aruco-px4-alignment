@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.py[cod]
+*.swp
+aruco_test.png
+gazebo_aruco.png
+kamera_ilk_kare.png
